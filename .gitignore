@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*
+
+# Build artifacts
+dist/
+build/
+coverage/
+output/
+
+# Editor/IDE
+.vscode/
+*.code-workspace
+
+# C/C++ build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Matriks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 style="text-align:center">THE MATRIXX</h2>
+    <p style="text-align:center; color: #555;">Let's become a genius matrix</p>
+
+    <div class="size-controls">
+        <div class="size-group">
+            <span>Ordo Matriks A</span>
+            <label>Baris <input id="rowsA" type="number" min="1" value="3"></label>
+            <label>Kolom <input id="colsA" type="number" min="1" value="3"></label>
+        </div>
+        <div class="size-group">
+            <span>Ordo Matriks B</span>
+            <label>Baris <input id="rowsB" type="number" min="1" value="3"></label>
+            <label>Kolom <input id="colsB" type="number" min="1" value="3"></label>
+        </div>
+    </div>
+    
+    <div class="grids-wrapper">
+        <div class="grid-container">
+            <span>Matriks A & Konstanta</span>
+            <div id="gridA"></div>
+        </div>
+        <div class="grid-container">
+            <span>Matriks B</span>
+            <div id="gridB"></div>
+        </div>
+    </div>
+
+    <div class="btn-group">
+        <button onclick="hitung('PENJUMLAHAN')">PENJUMLAHAN</button>
+        <button onclick="hitung('PENGURANGAN')">PENGURANGAN</button>
+        <button onclick="hitung('PERKALIAN')">PERKALIAN</button>
+        <button class="btn-special" onclick="hitung('ADJOIN')">ADJOIN</button>
+        <button class="btn-special" onclick="hitung('INVERS_OBE')">INVERS OBE</button>
+        <button class="btn-gauss" onclick="hitung('GAUSS')">GAUSS-JORDAN (SPL)</button>
+        <button onclick="hitung('DETERMINAN')">DETERMINAN</button>
+    </div>
+
+    <div class="output-area">
+        <div class="panel">
+            <h4>Hasil Akhir:</h4>
+            <div id="hasil"></div>
+        </div>
+        <div class="panel">
+            <h4>Proses Penyelesaian:</h4>
+            <div id="steps"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
